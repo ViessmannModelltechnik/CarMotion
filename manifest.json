@@ -6,6 +6,26 @@
   "carmanager": {
     "releases": [
 	  {
+        "version": "1.38 RC02",
+        "description": { 
+			"de": "<ol><li><p><strong>Online-Update-Repository</strong>: Firmware- und CarManager Updates k&ouml;nnen jetzt mit einem einzigen Klick direkt aus dem CarManager heraus installiert werden.</p></li><li><p><strong>Unterst&uuml;tzung f&uuml;r den Muldenkipper hinzugef&uuml;gt</strong>: Einschlie&szlig;lich einer neuen Benutzeroberfl&auml;che mit Einstellungen und Beschreibungen der verf&uuml;gbaren Funktionen.</p></li></ol>", 
+			"en": "<ol><li><p><strong>Online update repository:</strong> Firmware and application updates can now be installed with a single click directly from within the application.</p></li><li><p><strong>Added dump truck support:</strong> Includes a new user interface with settings and descriptions of the available functions.</p></li></ol>" },
+        "experimental": 1,
+        "denominator": "1.38",
+        "artifacts": [
+          {
+			"date" : "2026-12-03",
+            "os": "windows",
+            "arch": "x64",
+            "part": "installer",
+            "filename": "CarManager 1.38 RC02 setup.exe",
+            "url": "https://github.com/ViessmannModelltechnik/CarMotion/releases/download/app_1.38_RC02/CarManager_1.38_RC02_x64.exe",
+			"bytes": 33764918,
+			"sha256": "ca0caa04e4aca9d87a7a2bb57b305c54054e1e5d7aafeabe0920fb42f9e3aac9"
+          }
+        ]
+      },
+	  {
         "version": "1.36.20",
         "description": { 
 			"de": "<ol><li><p><strong>Online-Update-Repository</strong>: Firmware- und CarManager Updates k&ouml;nnen jetzt mit einem einzigen Klick direkt aus dem CarManager heraus installiert werden.</p></li><li><p><strong>Unterst&uuml;tzung f&uuml;r den Muldenkipper hinzugef&uuml;gt</strong>: Einschlie&szlig;lich einer neuen Benutzeroberfl&auml;che mit Einstellungen und Beschreibungen der verf&uuml;gbaren Funktionen.</p></li></ol>", 
