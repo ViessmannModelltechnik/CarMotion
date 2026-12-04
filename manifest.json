@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "revision": 7,
-  "updated": "2026-11-27",
+  "revision": 8,
+  "updated": "2026-12-04",
 
   "carmanager": {
     "releases": [
 	  {
-        "version": "1.38.RC03",
+        "version": "1.38.RC04",
         "description": { 
 			"de": "<ol><li><p><strong>Online-Update-Repository</strong>: Firmware- und CarManager Updates k&ouml;nnen jetzt mit einem einzigen Klick direkt aus dem CarManager heraus installiert werden.</p></li><li><p><strong>Unterst&uuml;tzung f&uuml;r den Muldenkipper hinzugef&uuml;gt</strong>: Einschlie&szlig;lich einer neuen Benutzeroberfl&auml;che mit Einstellungen und Beschreibungen der verf&uuml;gbaren Funktionen.</p></li></ol>", 
 			"en": "<ol><li><p><strong>Online update repository:</strong> Firmware and application updates can now be installed with a single click directly from within the application.</p></li><li><p><strong>Added dump truck support:</strong> Includes a new user interface with settings and descriptions of the available functions.</p></li></ol>" },
@@ -18,10 +18,10 @@
             "os": "windows",
             "arch": "x64",
             "part": "installer",
-            "filename": "CarManager 1.38 RC02 setup.exe",
-            "url": "ZS9Xvwn9it1QxaiSnhuabcANacd+nmPptxzEY0GuNwXQ2qPv7jd9iaL3UktHUnzPNqO1q+dQgQ9ae9myBOTurNz/xAzvpZjr0V2X58qZStuAgUO0Q46F0w6hZy+tBb14ZrD6Q+Rzm3Et5nIBMHFZJCndiAaEawk3/GVcYAnw6NCIbSrdF+/VTZy373tQkd9gErRWxtZrHu0kn0pImRQ=",
-			"bytes": 33173469,
-			"sha256": "ee31a468c3c442e2e088a8361fff67dfddd067f9b06b73a88ae0d1ce2483f8f5"
+            "filename": "CarManager 1.38 RC04 setup.exe",
+            "url": "aNbNyedAV30YDxxZBhm/tbFqW/AMfahORYulsd2Z2F/oHVUrYTBlcP88QFcUqYmHGpT5yf9/UNoi1gnN5777YrNE9z3FwZYicLAK9dNflnV9A4wEhWTvMozY5BnGBoD8Ws2ORQPZuHaPntSgfkKiRew5OSfGbgLOSqzZQNsOSqx0IE3UEVO9pREYzti/JNxR3IeTwvmeHjgl1a0ktG8=",
+			"bytes": 33296961,
+			"sha256": "1cc0db164454ac471c55ca6eda40dd9202dafb1961cb3bf443749b21c15d07ac"
           }
         ]
       },
