@@ -6,7 +6,7 @@
   "carmanager": {
     "releases": [
 	  {
-        "version": "1.38 RC02",
+        "version": "1.38.RC03",
         "description": { 
 			"de": "<ol><li><p><strong>Online-Update-Repository</strong>: Firmware- und CarManager Updates k&ouml;nnen jetzt mit einem einzigen Klick direkt aus dem CarManager heraus installiert werden.</p></li><li><p><strong>Unterst&uuml;tzung f&uuml;r den Muldenkipper hinzugef&uuml;gt</strong>: Einschlie&szlig;lich einer neuen Benutzeroberfl&auml;che mit Einstellungen und Beschreibungen der verf&uuml;gbaren Funktionen.</p></li></ol>", 
 			"en": "<ol><li><p><strong>Online update repository:</strong> Firmware and application updates can now be installed with a single click directly from within the application.</p></li><li><p><strong>Added dump truck support:</strong> Includes a new user interface with settings and descriptions of the available functions.</p></li></ol>" },
@@ -14,14 +14,14 @@
         "denominator": "1.38",
         "artifacts": [
           {
-			"date" : "2026-12-03",
+			"date" : "2026-12-04",
             "os": "windows",
             "arch": "x64",
             "part": "installer",
             "filename": "CarManager 1.38 RC02 setup.exe",
-            "url": "https://github.com/ViessmannModelltechnik/CarMotion/releases/download/app_1.38_RC02/CarManager_1.38_RC02_x64.exe",
-			"bytes": 33764918,
-			"sha256": "ca0caa04e4aca9d87a7a2bb57b305c54054e1e5d7aafeabe0920fb42f9e3aac9"
+            "url": "ZS9Xvwn9it1QxaiSnhuabcANacd+nmPptxzEY0GuNwXQ2qPv7jd9iaL3UktHUnzPNqO1q+dQgQ9ae9myBOTurNz/xAzvpZjr0V2X58qZStuAgUO0Q46F0w6hZy+tBb14ZrD6Q+Rzm3Et5nIBMHFZJCndiAaEawk3/GVcYAnw6NCIbSrdF+/VTZy373tQkd9gErRWxtZrHu0kn0pImRQ=",
+			"bytes": 33173469,
+			"sha256": "ee31a468c3c442e2e088a8361fff67dfddd067f9b06b73a88ae0d1ce2483f8f5"
           }
         ]
       },
@@ -140,6 +140,19 @@
 
   "firmware": {
     "vehicle": [
+	  {
+	    "version": "1.56.RC01",
+		"date" : "2026-12-04",
+		"description": { 
+			"de": "<ul><li>Muldenkipper: Die Kippfunktion wird jetzt automatisch deaktiviert, wenn das Fahrzeug ausgeschaltet wird. Dadurch wird verhindert, dass sie sich beim erneuten Starten des Fahrzeugs wieder nach oben bewegt. Diese Option kann im CarManager ein- und ausgeschaltet werden.</li></ul>", 
+			"en": "<ul><li>Dump truck: The dumper function is now automatically deactivated when the vehicle is turned off, preventing it from starting to move up again when the vehicle is restarted. This option can be toggled in CarManager.</li></ul>" },
+        "experimental": 1,
+		"exclusive_to": ["8601", "8602", "8603"],
+        "requires_carmanager": "1.36",
+		"url": "wvlJYhxPm+dlFvVM5YpggaMR2Rz5gJhBJwYTRx5qtVoFmOevE+aOf2pf/0LNud8s8ngW472ozsvUsidt5SoILH1C+msh8gKCcPXTgtRpVQ/Nj9qHNBjg0qtsgaOq6nDTYyd52xydjC+FyCYhlG7YR9m5s9A0ii+2hB2AJs9P56Q6eE6TcggBcEwTjt8/faB/D9bC6A==",
+		"bytes": 32255,
+		"sha256": "2a12769c066f59435fa29aed3e8d0d86b5bf7e48abeefff2d87a0accbc2c1af0"
+	  },	
 	  {
 	    "version": "1.54",
 		"date" : "2026-11-19",
