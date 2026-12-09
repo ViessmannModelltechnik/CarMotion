@@ -9,7 +9,7 @@
         "version": "1.39.02",
         "description": { 
 			"de": "Diagnostische Grafiken, die früher ein separates DIAG Programm waren, integriert."},
-        "experimental": 1,
+        "experimental": 3,
         "denominator": "1.38",
         "artifacts": [
           {
