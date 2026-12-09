@@ -6,6 +6,25 @@
   "carmanager": {
     "releases": [
 	  {
+        "version": "1.39.02",
+        "description": { 
+			"de": "Diagnostische Grafiken, die früher ein separates DIAG Programm waren, integriert."},
+        "experimental": 1,
+        "denominator": "1.38",
+        "artifacts": [
+          {
+			"date" : "2026-12-09",
+            "os": "windows",
+            "arch": "x64",
+            "part": "installer",
+            "filename": "CarManager 1.39.02 setup.exe",
+            "url": "2qIhZi8FSqh9oZyThewOGYjkKOoTymSUi1bVY327pqCZXhsQ+ccq3Og2AzLtpjYxcF3DrkvtpQAqJriL+PwcU8v7brt7YDQdRJh8dEuC+7yHBzPW5TGNZl0JmeQztoT1BEmHbZqgT0misweDhl1AmT/NhBfsBpsHVgPX507m/VFoH4yFSvNP1WU013j5KNJgiOwdixqq",
+			"bytes": 8725018,
+			"sha256": "3fecfdb5e73a4b2a6bfd3d281e6e6aa306864891e04c4a2cfc0a54e1b02ce660"
+          }
+        ]
+      },
+	  {
         "version": "1.38.RC05",
         "description": { 
 			"de": "<ol><li><p><strong>Online-Update-Repository</strong>: Firmware- und CarManager Updates k&ouml;nnen jetzt mit einem einzigen Klick direkt aus dem CarManager heraus installiert werden.</p></li><li><p><strong>Unterst&uuml;tzung f&uuml;r den Muldenkipper hinzugef&uuml;gt</strong>: Einschlie&szlig;lich einer neuen Benutzeroberfl&auml;che mit Einstellungen und Beschreibungen der verf&uuml;gbaren Funktionen.</p></li></ol>", 
