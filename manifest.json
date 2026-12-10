@@ -1,46 +1,37 @@
 {
   "schema": 1,
-  "revision": 9,
+  "revision": 10,
   "updated": "2026-12-10",
 
   "carmanager": {
     "releases": [
 	  {
-        "version": "1.39.02",
+        "version": "1.38",
         "description": { 
-			"de": "Diagnostische Grafiken, die früher ein separates DIAG Programm waren, integriert."},
-        "experimental": 3,
+			"de": "<ol><li><strong>Online-Update-Repository</strong>: Firmware- und CarManager Updates können jetzt mit einem einzigen Klick direkt aus dem CarManager heraus installiert werden.</li><li><strong>Modernisierte Benutzeroberfläche</strong>: Die Benutzeroberfläche übernimmt jetzt automatisch den Farbmodus des Betriebssystems. Im Info-Bereich kann auch manuell zwischen hellem und dunklem Modus gewechselt werden.</li><li><strong>Unterstützung für den Muldenkipper hinzugefügt</strong>: Einschließlich einer neuen Benutzeroberfläche mit Einstellungen und Beschreibungen der verfügbaren Funktionen.</li></ol>", 
+			"en": "<ol><li><strong>Online update repository:</strong> Firmware and application updates can now be installed with a single click directly from within the application.</li><li><strong>Modernized user interface</strong>: The interface now automatically follows the operating system's color mode. You can also manually switch between light and dark modes in the Info panel.</li><li><strong>Added dump truck support:</strong> Includes a new user interface with settings and descriptions of the available functions.</li></ol>" },
+        "experimental": 0,
         "denominator": "1.38",
         "artifacts": [
           {
-			"date" : "2026-12-09",
+			"date" : "2026-12-10",
             "os": "windows",
             "arch": "x64",
             "part": "installer",
-            "filename": "CarManager 1.39.02 setup.exe",
-            "url": "+H1UHBy21Byl/gy7uviq+fmO2fassMnGY1iVtO4cI3p+PIBk4S5wmlIxjmva3Rvbsds/Lh4NK+cOAHrDTadgNdhOdP58aIqChjhP7WjqqnA592MLShXgpKVWtLXsVkd9sG8YkMheMqtLdObV5XnlkwKyekq16sLyFp1ur/tZ92xiTxpy11Ct23yNTKdkf1iVhvnOPcSBYybSAKS/CNg=",
-			"bytes": 8725018,
-			"sha256": "3fecfdb5e73a4b2a6bfd3d281e6e6aa306864891e04c4a2cfc0a54e1b02ce660"
-          }
-        ]
-      },
-	  {
-        "version": "1.38.RC05",
-        "description": { 
-			"de": "<ol><li><p><strong>Online-Update-Repository</strong>: Firmware- und CarManager Updates k&ouml;nnen jetzt mit einem einzigen Klick direkt aus dem CarManager heraus installiert werden.</p></li><li><p><strong>Unterst&uuml;tzung f&uuml;r den Muldenkipper hinzugef&uuml;gt</strong>: Einschlie&szlig;lich einer neuen Benutzeroberfl&auml;che mit Einstellungen und Beschreibungen der verf&uuml;gbaren Funktionen.</p></li></ol>", 
-			"en": "<ol><li><p><strong>Online update repository:</strong> Firmware and application updates can now be installed with a single click directly from within the application.</p></li><li><p><strong>Added dump truck support:</strong> Includes a new user interface with settings and descriptions of the available functions.</p></li></ol>" },
-        "experimental": 1,
-        "denominator": "1.38",
-        "artifacts": [
-          {
-			"date" : "2026-12-07",
-            "os": "windows",
+            "filename": "CarManager 1.38 setup.exe",
+            "url": "https://github.com/ViessmannModelltechnik/CarMotion/releases/download/app_1.38/CarManager.1.38.x64.exe",
+			"bytes": 34088808,
+			"sha256": "e92a47edb6a631f4d99a7774a5488f21ce597827f9bc7567bb8ae82178103663"
+          },
+		  {
+			"date" : "2026-12-10",
+            "os": "MacOS",
             "arch": "x64",
             "part": "installer",
-            "filename": "CarManager 1.38 RC05 setup.exe",
-            "url": "XjPBQc2ngCUCbRhXrwkhiOfmSJRfMyHFK3oe5KcZBjaxAPY47ldWsgyBocnlf3QSZdpp32eQoseCI6jCBgPy/MWAvb1bCWYJaIIW11Aa2TcYRLRptBj/t7RCxVbXdf9/BiM8GMzmlATPNzXni9M6JDdZ04449JveV6RFHM77Klwdq+2l/BBLjb4B+BPhcSwudJfT4m3EfAMxx8e0Vlg=",
-			"bytes": 33297407,
-			"sha256": "b8988322506809945879268b42a902cf573c7310ed2940b65b536667734ed993"
+            "filename": "CarManager 1.38.dmg",
+            "url": "https://github.com/ViessmannModelltechnik/CarMotion/releases/download/app_1.38/CarManager.1.38.dmg",
+			"bytes": 48609792,
+			"sha256": "6f4a98eb2cf5115cf5060e75908910cbea77f458ab72be202ce1b663dcca2bde"
           }
         ]
       },
