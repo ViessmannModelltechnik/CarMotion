@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 8,
-  "updated": "2026-12-04",
+  "revision": 9,
+  "updated": "2026-12-10",
 
   "carmanager": {
     "releases": [
@@ -18,7 +18,7 @@
             "arch": "x64",
             "part": "installer",
             "filename": "CarManager 1.39.02 setup.exe",
-            "url": "2qIhZi8FSqh9oZyThewOGYjkKOoTymSUi1bVY327pqCZXhsQ+ccq3Og2AzLtpjYxcF3DrkvtpQAqJriL+PwcU8v7brt7YDQdRJh8dEuC+7yHBzPW5TGNZl0JmeQztoT1BEmHbZqgT0misweDhl1AmT/NhBfsBpsHVgPX507m/VFoH4yFSvNP1WU013j5KNJgiOwdixqq",
+            "url": "+H1UHBy21Byl/gy7uviq+fmO2fassMnGY1iVtO4cI3p+PIBk4S5wmlIxjmva3Rvbsds/Lh4NK+cOAHrDTadgNdhOdP58aIqChjhP7WjqqnA592MLShXgpKVWtLXsVkd9sG8YkMheMqtLdObV5XnlkwKyekq16sLyFp1ur/tZ92xiTxpy11Ct23yNTKdkf1iVhvnOPcSBYybSAKS/CNg=",
 			"bytes": 8725018,
 			"sha256": "3fecfdb5e73a4b2a6bfd3d281e6e6aa306864891e04c4a2cfc0a54e1b02ce660"
           }
@@ -160,15 +160,15 @@
   "firmware": {
     "vehicle": [
 	  {
-	    "version": "1.56.RC01",
+	    "version": "1.56",
 		"date" : "2026-12-04",
 		"description": { 
 			"de": "<ul><li>Muldenkipper: Die Kippfunktion wird jetzt automatisch deaktiviert, wenn das Fahrzeug ausgeschaltet wird. Dadurch wird verhindert, dass sie sich beim erneuten Starten des Fahrzeugs wieder nach oben bewegt. Diese Option kann im CarManager ein- und ausgeschaltet werden.</li></ul>", 
 			"en": "<ul><li>Dump truck: The dumper function is now automatically deactivated when the vehicle is turned off, preventing it from starting to move up again when the vehicle is restarted. This option can be toggled in CarManager.</li></ul>" },
-        "experimental": 1,
+        "experimental": 0,
 		"exclusive_to": ["8601", "8602", "8603"],
-        "requires_carmanager": "1.36",
-		"url": "wvlJYhxPm+dlFvVM5YpggaMR2Rz5gJhBJwYTRx5qtVoFmOevE+aOf2pf/0LNud8s8ngW472ozsvUsidt5SoILH1C+msh8gKCcPXTgtRpVQ/Nj9qHNBjg0qtsgaOq6nDTYyd52xydjC+FyCYhlG7YR9m5s9A0ii+2hB2AJs9P56Q6eE6TcggBcEwTjt8/faB/D9bC6A==",
+        "requires_carmanager": "1.38",
+		"url": "https://github.com/ViessmannModelltechnik/CarMotion/releases/download/car_1.56/car.1.56.vgu",
 		"bytes": 32255,
 		"sha256": "2a12769c066f59435fa29aed3e8d0d86b5bf7e48abeefff2d87a0accbc2c1af0"
 	  },	
