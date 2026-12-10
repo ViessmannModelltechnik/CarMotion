@@ -38,29 +38,9 @@
             "arch": "x64",
             "part": "installer",
             "filename": "CarManager 1.38 RC05 setup.exe",
-            "url": "AA+bO1CsdI5Am53exMQIUPldVEc/9XQiyzItuCXP5ZHXbvmeewHnTL81xREakma7Hd4lMc4L0arwNbUx/owToBGTc3GOCQK9rXIHEp4c0FBn1Vp7Fz4qXAb+BU9oBjm1xsYC8Hdn+OSVh2br+Byj8BG/akh+Qkl1PkTlD8QoVeIF51NGEuu+j5qfUfnZsg/ltPrxO7wuhIg=",
+            "url": "XjPBQc2ngCUCbRhXrwkhiOfmSJRfMyHFK3oe5KcZBjaxAPY47ldWsgyBocnlf3QSZdpp32eQoseCI6jCBgPy/MWAvb1bCWYJaIIW11Aa2TcYRLRptBj/t7RCxVbXdf9/BiM8GMzmlATPNzXni9M6JDdZ04449JveV6RFHM77Klwdq+2l/BBLjb4B+BPhcSwudJfT4m3EfAMxx8e0Vlg=",
 			"bytes": 33297407,
 			"sha256": "b8988322506809945879268b42a902cf573c7310ed2940b65b536667734ed993"
-          }
-        ]
-      },
-	  {
-        "version": "1.36.20",
-        "description": { 
-			"de": "<ol><li><p><strong>Online-Update-Repository</strong>: Firmware- und CarManager Updates k&ouml;nnen jetzt mit einem einzigen Klick direkt aus dem CarManager heraus installiert werden.</p></li><li><p><strong>Unterst&uuml;tzung f&uuml;r den Muldenkipper hinzugef&uuml;gt</strong>: Einschlie&szlig;lich einer neuen Benutzeroberfl&auml;che mit Einstellungen und Beschreibungen der verf&uuml;gbaren Funktionen.</p></li></ol>", 
-			"en": "<ol><li><p><strong>Online update repository:</strong> Firmware and application updates can now be installed with a single click directly from within the application.</p></li><li><p><strong>Added dump truck support:</strong> Includes a new user interface with settings and descriptions of the available functions.</p></li></ol>" },
-        "experimental": 1,
-        "denominator": "1.36",
-        "artifacts": [
-          {
-			"date" : "2026-11-26",
-            "os": "windows",
-            "arch": "x64",
-            "part": "installer",
-            "filename": "CarManager 1.36.20 setup.exe",
-            "url": "mr2PfyOGVWD+3OUMQbMtHjwdeN6f18AHaZ2uyW1jD4QqVILLa9Bp+fsdF4bnySnk7fQ6wJTZDagkmCFXkmRpKpR6YcXNLz6uRqUWo/hbGVHygrLeChDgI3m7C0RUi5RN83BGlNAMOn+8kP4K/moWx600bSjCu5mvQ4916rH1rZYtWLUYapeKdJEJeVOqHTmc/vpfzId9asNTmu0bQyE=",
-			"bytes": 8489976,
-			"sha256": "45a223ba59c972524d43af65df5d696345f22c1351035c7b6ec1a2a1a418f787"
           }
         ]
       },
