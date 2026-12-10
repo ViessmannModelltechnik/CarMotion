@@ -6,6 +6,25 @@
   "carmanager": {
     "releases": [
 	  {
+        "version": "1.39.02",
+        "description": { 
+			"de": "Diagnostische Grafiken, die früher ein separates DIAG Programm waren, integriert."},
+        "experimental": 3,
+        "denominator": "1.38",
+        "artifacts": [
+          {
+			"date" : "2026-12-09",
+            "os": "windows",
+            "arch": "x64",
+            "part": "installer",
+            "filename": "CarManager 1.39.02 setup.exe",
+            "url": "+H1UHBy21Byl/gy7uviq+fmO2fassMnGY1iVtO4cI3p+PIBk4S5wmlIxjmva3Rvbsds/Lh4NK+cOAHrDTadgNdhOdP58aIqChjhP7WjqqnA592MLShXgpKVWtLXsVkd9sG8YkMheMqtLdObV5XnlkwKyekq16sLyFp1ur/tZ92xiTxpy11Ct23yNTKdkf1iVhvnOPcSBYybSAKS/CNg=",
+			"bytes": 8725018,
+			"sha256": "3fecfdb5e73a4b2a6bfd3d281e6e6aa306864891e04c4a2cfc0a54e1b02ce660"
+          }
+        ]
+      },
+	  {
         "version": "1.38",
         "description": { 
 			"de": "<ol><li><strong>Online-Update-Repository</strong>: Firmware- und CarManager Updates können jetzt mit einem einzigen Klick direkt aus dem CarManager heraus installiert werden.</li><li><strong>Modernisierte Benutzeroberfläche</strong>: Die Benutzeroberfläche übernimmt jetzt automatisch den Farbmodus des Betriebssystems. Im Info-Bereich kann auch manuell zwischen hellem und dunklem Modus gewechselt werden.</li><li><strong>Unterstützung für den Muldenkipper hinzugefügt</strong>: Einschließlich einer neuen Benutzeroberfläche mit Einstellungen und Beschreibungen der verfügbaren Funktionen.</li></ol>", 
