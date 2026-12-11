@@ -6,6 +6,25 @@
   "carmanager": {
     "releases": [
 	  {
+        "version": "1.39.03",
+        "description": { 
+			"de": "Diagnostische Grafiken, die früher ein separates DIAG Programm waren, integriert. Kipper Grundeinstellungen aktualisiert."},
+        "experimental": 6,
+        "denominator": "1.38",
+        "artifacts": [
+          {
+			"date" : "2026-12-09",
+            "os": "windows",
+            "arch": "x64",
+            "part": "installer",
+            "filename": "CarManager 1.39.03 setup.exe",
+            "url": "++P49wda4sT+tApoqbtnTqnuMtPJi4jvfAM0zVBk3KIBg4+B1i/Itlb3lOiMnV/ipM2VCUHfHGi61CyP1AErf+Acv+Ow0qCekFWf5lOCmSjl+h/20A8yhzxBmywSVjcaTrTpPUMsZhyfyKKaXy9wwRat2E8KRrSXwwyrEX8ALeSAc1Vp67RYM9mMa7a4cU5dn4qi3Na4VbYqPT04vuc=",
+			"bytes": 8725075,
+			"sha256": "4c45e58adeb6edd35ac91e27215f6c963ce8757c497a25fd41a7eee54704936a"
+          }
+        ]
+      },
+	  {
         "version": "1.39.02",
         "description": { 
 			"de": "Diagnostische Grafiken, die früher ein separates DIAG Programm waren, integriert."},
