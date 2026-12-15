@@ -169,6 +169,18 @@
   "firmware": {
     "vehicle": [
 	  {
+	    "version": "1.57.01 Charger vs IR",
+		"date" : "2026-12-15",
+		"description": { 
+			"hu": "<ul><li>Infravörös bemenet kikapcsolva az induktív töltőn.</li></ul>", 
+			"en": "<ul><li>Completely disables the IR interrupt while the vehicle is on the charger, inclusinvely during the arrival.</li></ul>" },
+        "experimental": 4,
+        "requires_carmanager": "1.36",
+		"url": "30u9V+O8I2CF1DsGckq4S/V1aYept4b7K+c48Gg6kVWFCMZYLeDrQAWWDgTpI6sxpZNomFwSw2agoAW/BX0uJt9a7bn8YD40zWJWc5kGB3BaIPZ8+PObaJO7h6zmaZqPouYXGPVK61OSsv0R0vvE35FgLFklQzkKO4VP8sMDHCaJm77dm56pVqHYspBaiD4L2A==",
+		"bytes": 32255,
+		"sha256": "914db35646e82df1dcfa88d33f9d52bda9ae0c9a2f739a1645937e1ece32c594"
+	  },
+	  {
 	    "version": "1.56",
 		"date" : "2026-12-04",
 		"description": { 
