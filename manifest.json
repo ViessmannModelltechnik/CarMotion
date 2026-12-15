@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 10,
-  "updated": "2026-12-10",
+  "revision": 11,
+  "updated": "2026-12-15",
 
   "carmanager": {
     "releases": [
@@ -193,6 +193,39 @@
 		"url": "https://github.com/ViessmannModelltechnik/CarMotion/releases/download/car_1.54/vehicle-1.54",
 		"bytes": 32255,
 		"sha256": "2505485d8598c98409061248c97cf813790412186020eb13c3dc1ad9d8d88670"
+	  },
+	  {
+	    "version": "1.53.09 IR noise count +scope",
+		"date" : "2026-11-09",
+		"description": { 
+			"en": "<ul><li>Counts the number of IR interrupts (displayed as the battery voltage) and the number of MCU cycles (displayed as the charging voltage), activated when CV30 is set to value 1. </li><li>Debug outputs for the oscilloscope.</li></ul>" },
+        "experimental": 5,
+        "requires_carmanager": "1.36",
+		"url": "k4D3vRKmyq6VeJXlt1rBq9cltnHCRvWsT/jI9mky6mkHIVOs3fNur3RcoAev2qAThrRkOGpBz3cT37KfXNsgcuEBukvhdCvAnQEWgkvMI0ePkad8J14v5XlLudbTiGd6NQXX8bnmwVtJV//TcqIJ1A0j9mQNVgsEmpYyOgmcDUXspNf5sNtjxTUoJXPtKN4kx+b3N89rWgazCqCAxe46h+O49zUxvg==",
+		"bytes": 32255,
+		"sha256": "d1f9e48e876c9408c166e869f353c0d5c93ee714ceeb6b7efe58111f488df81c"
+	  },
+	  {
+	    "version": "1.53.09 IR noise count",
+		"date" : "2026-11-06",
+		"description": { 
+			"en": "<ul><li>Counts the number of IR interrupts (displayed as the battery voltage) and the number of MCU cycles (displayed as the charging voltage), activated when CV30 is set to value 1.</li></ul>" },
+        "experimental": 5,
+        "requires_carmanager": "1.36",
+		"url": "tkzvMfH14UusVZcyYwcmqK3z8Ddv++F7bW197RiLAF3Z7qNmOqqlrA26stz8UIewpY8Gthe63X7+HjbmX33eQLdMF7pxd8DoDtko4GmMKzj9f0LndrrTizUqYJNGz0/1qAkyWAMN5uNE+GnJt2h3X7x303zinBPMy9PF5llxEaGH5WxhIt2+siZqJqi07UT+qPUhUdrDpOhlQYNp7ER1sDI5Sce+D/wdSA==",
+		"bytes": 32386,
+		"sha256": "18f99050698b2d2b327402703a61d7f4f5b293a99665328f6d3ac7f9bf2b6b4a"
+	  },
+	  {
+	    "version": "1.53.03 infra disable",
+		"date" : "2026-10-27",
+		"description": { 
+			"en": "<ul><li>If the infrared adaptive cruise control is disabled, the complete interrupt system for the receiver will be disabled. Otherwise the generic firmware only disables the sending of messages. </li></ul>" },
+        "experimental": 5,
+        "requires_carmanager": "1.36",
+		"url": "o2HepJk9hYQqZfwRZ2IMaYiKlUzlsVSaPhBGB71NhhvJF7Xp1a7oMIP4eG76wxPSqBa+mj7k024zmQheVc40z6s7KMCCtwbEghqdsQMywPlDWSHhcWw0U+pnMEajnnipFdq5uJHevXdHocjatyEnkn0qDQYye9fnvugOViae1L8CKkfiQChDNX8OIQiBgDKBIUqagVjcD+6z5KXRcFr3",
+		"bytes": 32517,
+		"sha256": "03ecf51af60649e3127babeb5f67e5df65548b1d00f8d4b15753cce81a39a500"
 	  },
       {
         "version": "1.52",
