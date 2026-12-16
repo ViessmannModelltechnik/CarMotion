@@ -169,16 +169,16 @@
   "firmware": {
     "vehicle": [
 	  {
-	    "version": "1.57.01 Charger vs IR",
-		"date" : "2026-12-15",
+	    "version": "1.57.02 Charger vs IR",
+		"date" : "2026-12-16",
 		"description": { 
-			"hu": "<ul><li>Infravörös bemenet kikapcsolva az induktív töltőn.</li></ul>", 
-			"en": "<ul><li>Completely disables the IR interrupt while the vehicle is on the charger, inclusinvely during the arrival.</li></ul>" },
+			"hu": "<ul><li>Infravörös bemenet kikapcsolva az induktív töltőn, az érkezés közbeni helykeresés alatt.</li></ul>", 
+			"en": "<ul><li>Completely disables the IR interrupt while the vehicle is seeking the position during arrival on the charger.</li></ul>" },
         "experimental": 4,
         "requires_carmanager": "1.36",
-		"url": "30u9V+O8I2CF1DsGckq4S/V1aYept4b7K+c48Gg6kVWFCMZYLeDrQAWWDgTpI6sxpZNomFwSw2agoAW/BX0uJt9a7bn8YD40zWJWc5kGB3BaIPZ8+PObaJO7h6zmaZqPouYXGPVK61OSsv0R0vvE35FgLFklQzkKO4VP8sMDHCaJm77dm56pVqHYspBaiD4L2A==",
+		"url": "a37Dq8UwcUTg28JljXCDPfsAE4nB5vXBp9qRIH5HKwGquMQnRPGGYzKqaACme8Za39OD4h8ch04nB3CYigRhLJgclVgtcPoDENklLXCP5iNSSjCfHQ72esItlORI9iI/pXnvejTNQ6KCnzoYiFY1OVdLJFk/Ipj0Sn5rM03g2aMwRP2lROa8ETWQAzgQkLBbog==",
 		"bytes": 32255,
-		"sha256": "914db35646e82df1dcfa88d33f9d52bda9ae0c9a2f739a1645937e1ece32c594"
+		"sha256": "4842d3aeac1b2b31d3d4056db992546214240b34274dc6e70150997948754402"
 	  },
 	  {
 	    "version": "1.56",
