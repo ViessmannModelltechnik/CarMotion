@@ -169,6 +169,28 @@
   "firmware": {
     "vehicle": [
 	  {
+	    "version": "1.57.08 IR noise count",
+		"date" : "2026-12-29",
+		"description": { 
+			"en": "<ul><li>Redesigned task scheduler more resistent to IR noise. Reverted part of the optimization which could affect the remote controller.</li><li>Counts the number of IR interrupts (displayed as the battery voltage) and the number of MCU cycles (displayed as the charging voltage), activated when CV30 is set to value 1.</li></ul>" },
+        "experimental": 4,
+        "requires_carmanager": "1.36",
+		"url": "iPFycdi7wnF/E24/XvMtBSnxE9XaaggIp8GZzAG/XpfFO5gnd3tECB9Bu6Gog9LadoDDGvuIWvtZWk7MjyuzxHRaWLokTBiksfjg/GpkXjLzR9kSr7YHFoYHU3EgE+Nzmad4M99bIuoyOmvzEkRER8ZRq4S0t+VPKxZ7bUZov+x8QcAbPzk6KuhN8J0lSaMhQgL6wVhEGqyX9SYVDa0bi+orivE=",
+		"bytes": 32517,
+		"sha256": "1939f594aa7ef5a2c5720a47ed816421c483547d64aa7cfc3deaf6f67fa4ed07"
+	  },
+	  {
+	    "version": "1.57.08",
+		"date" : "2026-12-29",
+		"description": { 
+			"en": "<ul><li>Redesigned task scheduler more resistent to IR noise. Reverted part of the optimization which could affect the remote controller.</li></ul>" },
+        "experimental": 2,
+        "requires_carmanager": "1.36",
+		"url": "nR2HfZbTS6t/PmNfFx8hZIfTeQQatvKTi8LkO+/y9CNgs88WBEfjxiSme8QRnhckaEmwmwb0gdALJ90Up3tkJrb/M+uP+1gXNOqG1Wepx7qZjiMTxUvWfYGAKN+csV496GMTfXuYrJnHxpzUvOwD9oWFEw3Mv99k28U7yqOvprGoWw/YGhRCE/dx/FZeilkL5g==",
+		"bytes": 32386,
+		"sha256": "dbd053f9d642025eb1504d82cce88c4eb7f0158fe7dd1fb41c62f7b889500227"
+	  },	
+	  {
 	    "version": "1.57.07 IR noise count",
 		"date" : "2026-12-22",
 		"description": { 
